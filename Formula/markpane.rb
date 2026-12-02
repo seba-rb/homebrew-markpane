@@ -1,9 +1,9 @@
 class Markpane < Formula
   desc "Markpane CLI: smart views, frontmatter queries, and Agent Briefs from the terminal"
   homepage "https://markpane.com"
-  url "https://markpane.com/downloads/markpane-cli-0.16.2.zip"
-  sha256 "1e9e7723c71eadc0c2278b43b151f682d36bed384fdbf28accbf5258c52730e3"
-  version "0.16.2"
+  url "https://markpane.com/downloads/markpane-cli-0.17.0.zip"
+  sha256 "9968fa8f0f192d4a223d3e745e1f457800d4eec80ebac6b623aab479d9a1b1c4"
+  version "0.17.0"
   license :cannot_represent
 
   on_macos do
